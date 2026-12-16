@@ -1,0 +1,14 @@
+# HUST Bearing Dataset
+
+## Deskripsi
+Dataset yang digunakan dalam penelitian ini adalah HUST Bearing Dataset yang dikembangkan oleh Nguyen Duc Thuan dan Hoang Si Hong (2023). Dataset berisi rekaman sinyal getaran bearing dengan berbagai tipe, kondisi kerusakan, dan variasi pembebanan.
+
+Dalam penelitian ini, data yang digunakan dibatasi pada bearing tipe 6205 dengan pembebanan 200 W, yang mencakup empat kondisi, yaitu Healthy, Inner Race Fault, Outer Race Fault, dan Ball Fault.
+
+## Sumber Dataset
+Dataset dapat diakses dan diunduh melalui tautan berikut:
+
+https://data.mendeley.com/datasets/cbv7jyx4p9/3
+
+## Referensi
+Thuan, N. D., & Hong, H. S. (2023). HUST Bearing: A Practical Dataset for Ball Bearing Fault Diagnosis.
